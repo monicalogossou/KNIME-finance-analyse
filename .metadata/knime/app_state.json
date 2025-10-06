@@ -1,0 +1,39 @@
+{
+  "version" : "5.7.0.v202509011500",
+  "projects" : [ {
+    "name" : "Credit_Risk_Analyse",
+    "active" : false,
+    "origin" : {
+      "providerId" : "local",
+      "spaceId" : "local",
+      "relativePath" : "Credit_Risk_Analyse"
+    }
+  }, {
+    "name" : "Finance_Analyse",
+    "active" : true,
+    "origin" : {
+      "providerId" : "local",
+      "spaceId" : "local",
+      "relativePath" : "Finance_Analyse"
+    }
+  } ],
+  "mostRecentlyUsedProjects" : [ {
+    "name" : "Credit_Risk_Analyse",
+    "timeUsed" : "2025-10-06T02:29:16.41821Z",
+    "origin" : {
+      "providerId" : "local",
+      "spaceId" : "local",
+      "projectType" : "WORKFLOW",
+      "relativePath" : "Credit_Risk_Analyse"
+    }
+  }, {
+    "name" : "Finance_Analyse",
+    "timeUsed" : "2025-10-06T02:29:47.5562025Z",
+    "origin" : {
+      "providerId" : "local",
+      "spaceId" : "local",
+      "projectType" : "WORKFLOW",
+      "relativePath" : "Finance_Analyse"
+    }
+  } ]
+}
